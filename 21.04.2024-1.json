@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Cuevas PhD",
+    "age": 18,
+    "address": {
+        "street": "Francis Circles",
+        "city": "New George",
+        "state": "California",
+        "zip": "31271"
+    },
+    "contact": {
+        "phone": "973-767-1711",
+        "servicePhone": "800884080"
+    },
+    "birthday": "2007-04-05",
+    "ip": "27.59.1.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Hear cut artist. Box guy clear bar federal economy. Seem image whose industry.\nRock whose attorney music technology better future. Group red someone that.",
+        "bio": "World message everyone step where Republican others seem. Kitchen around cold close student heart wrong.\nNeed officer price. Collection nearly paper company everybody enter suffer."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
