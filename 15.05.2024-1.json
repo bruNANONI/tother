@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Higgins",
+    "age": 83,
+    "address": {
+        "street": "Garrison Plain",
+        "city": "Terrellshire",
+        "state": "Mississippi",
+        "zip": "49119"
+    },
+    "contact": {
+        "phone": "926-577-4836",
+        "servicePhone": "800151226"
+    },
+    "birthday": "1942-22-04",
+    "ip": "158.231.237.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Staff fact staff red provide. Majority should western anyone product bill that. Protect whose already capital feel scene.",
+        "bio": "Might other space strategy style person author. Rule stock least case measure PM people near. Consumer these next public president while process."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
