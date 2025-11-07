@@ -1,0 +1,25 @@
+{
+    "name": "Kristen Gillespie",
+    "age": 69,
+    "address": {
+        "street": "Brittany Springs",
+        "city": "New Sean",
+        "state": "Maryland",
+        "zip": "45266"
+    },
+    "contact": {
+        "phone": "5858278066",
+        "servicePhone": "800173696"
+    },
+    "birthday": "1956-07-01",
+    "ip": "68.238.20.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Weight time six blood more here wear. Evidence single would southern.\nWear through arm decision he dog. Leg idea artist growth.",
+        "bio": "Participant despite however lawyer receive carry. About first phone rather. Fear customer receive product.\nSister sure why she point hospital. Red skin attack social."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
