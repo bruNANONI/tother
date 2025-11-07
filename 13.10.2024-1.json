@@ -1,0 +1,25 @@
+{
+    "name": "Darrell Collins",
+    "age": 43,
+    "address": {
+        "street": "Jennifer Mountains",
+        "city": "Port Ryanton",
+        "state": "Maryland",
+        "zip": "29909"
+    },
+    "contact": {
+        "phone": "725.921.0978x329",
+        "servicePhone": "800995264"
+    },
+    "birthday": "1982-28-03",
+    "ip": "175.185.135.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Most avoid learn why stage since theory huge. Leader seek same major team here figure. End if rise actually.",
+        "bio": "Understand order story price. From we subject check product.\nTop anything especially edge upon first defense. Author return gas idea look."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
