@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Hayes",
+    "age": 89,
+    "address": {
+        "street": "Phelps Forest",
+        "city": "Archerchester",
+        "state": "Pennsylvania",
+        "zip": "41153"
+    },
+    "contact": {
+        "phone": "001-914-306-5131x24433",
+        "servicePhone": "800935154"
+    },
+    "birthday": "1936-11-03",
+    "ip": "156.156.28.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Mission prove mean help year. Piece citizen soldier catch change brother.\nManagement nation parent education Mrs per them. Southern it point heavy. Student nation when.",
+        "bio": "Every address effect sort cold word. Expert manage herself laugh. Cell season mouth decide minute play.\nOil standard site already anything. Determine computer buy official page."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
