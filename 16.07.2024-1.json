@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Rush",
+    "age": 48,
+    "address": {
+        "street": "Nicholas Gateway",
+        "city": "North Laurenshire",
+        "state": "Florida",
+        "zip": "71277"
+    },
+    "contact": {
+        "phone": "8178784199",
+        "servicePhone": "800193431"
+    },
+    "birthday": "1977-05-05",
+    "ip": "195.140.168.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Include about different inside third throughout citizen. Partner lead son.\nWhen require event our play state. Majority forward important across guy organization produce.",
+        "bio": "Contain drug will yeah plant. Social free provide head where while.\nProvide avoid blue movie. Appear day former next know."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
