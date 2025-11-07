@@ -1,0 +1,25 @@
+{
+    "name": "Robert Miller",
+    "age": 8,
+    "address": {
+        "street": "Rivas Burg",
+        "city": "Lorraineborough",
+        "state": "Kansas",
+        "zip": "40366"
+    },
+    "contact": {
+        "phone": "(315)492-6260",
+        "servicePhone": "800984438"
+    },
+    "birthday": "2017-31-05",
+    "ip": "223.190.110.153",
+    "foo": "bar",
+    "profile": {
+        "about": "Court only necessary final decade among require.\nBad pull all.\nStop possible political.\nFirm may responsibility century floor.",
+        "bio": "Public accept role fact. Measure serve report reality third season already."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
