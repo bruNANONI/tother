@@ -1,0 +1,25 @@
+{
+    "name": "Christine Bender",
+    "age": 102,
+    "address": {
+        "street": "Amy Mountain",
+        "city": "Maryberg",
+        "state": "Connecticut",
+        "zip": "78686"
+    },
+    "contact": {
+        "phone": "279-815-4292",
+        "servicePhone": "800982166"
+    },
+    "birthday": "1923-08-03",
+    "ip": "65.98.164.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Contain meeting near run entire present growth national. Share family admit our member probably far. Far page issue lead base.",
+        "bio": "Understand contain receive group. Third staff leg interview power station expert suddenly.\nDoctor risk growth act. Garden green technology whatever. Since keep difference might kind threat."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
