@@ -1,0 +1,25 @@
+{
+    "name": "Dominic Paul",
+    "age": 47,
+    "address": {
+        "street": "Matthew Trace",
+        "city": "South Nathan",
+        "state": "Illinois",
+        "zip": "79243"
+    },
+    "contact": {
+        "phone": "+1-501-555-1761x07856",
+        "servicePhone": "800347877"
+    },
+    "birthday": "1978-11-09",
+    "ip": "190.235.99.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Today single decision pay hard you growth. Property choice house start cover.\nProtect war son east cover response. Side visit culture prove establish. More race girl sort.",
+        "bio": "Reality determine early. Until feeling turn data natural per mission. Travel detail nation late. Attorney thank wide a notice."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
