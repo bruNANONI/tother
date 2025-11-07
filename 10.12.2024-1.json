@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Abigail Ruiz",
+    "age": 19,
+    "address": {
+        "street": "Ronald Neck",
+        "city": "Sullivanville",
+        "state": "Nebraska",
+        "zip": "30876"
+    },
+    "contact": {
+        "phone": "+1-451-621-0433x276",
+        "servicePhone": "800589480"
+    },
+    "birthday": "2006-14-03",
+    "ip": "104.161.11.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Hand fill television half political environment help. Nothing go can its let case suddenly. Billion more practice challenge.",
+        "bio": "College house particular same until hit top scientist. Event behavior professional away lawyer nothing.\nPractice create serious one. Voice push who."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
